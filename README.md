@@ -85,4 +85,4 @@ The report describes the submitted version. The code here was extended and clean
 
 ## Team
 
-Built by Amr Yehya, Ziad Ashraf and Omar Yasser for the Artificial Intelligence course (CSE464A), MSA University, Spring 2026.
+Built by Amr Yehya, Ziad Ashraf and Omar Yasser for the Artificial Intelligence course (CSE464A), Spring 2026.
